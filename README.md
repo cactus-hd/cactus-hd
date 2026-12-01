@@ -47,9 +47,8 @@ I believe the internet is a playground, code is a creative tool, and there's alw
 
 ---
 
-### ☁️ YOU MADE IT THIS FAR!
+### ☁️ Thanks for visiting my GitHub.
 
-Thanks for visiting my GitHub.
 
 Stay curious. Keep creating. Break things (responsibly).
 
