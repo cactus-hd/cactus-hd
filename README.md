@@ -12,7 +12,7 @@
   <img src="https://img.shields.io/badge/COFFEE-Required-FFFFFF?style=for-the-badge&labelColor=18181B" />
 
   <br/><br/>
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/amirabbas-jarireh-29b8ba37a) [![About Me](https://img.shields.io/badge/About%20Me-%2318181B.svg?logo=aboutdotme&logoColor=white)](https://amirabbasjr.vercel.app) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amirabbasjarireh8@gmail.com) 
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/linkedin.com/in/amirabbas-jarireh-29b8ba37a) [![About Me](https://img.shields.io/badge/About%20Me-%2318181B.svg?logo=aboutdotme&logoColor=white)](https://amirjr.ir) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:amirabbasjarireh8@gmail.com) 
 </div>
 
 ---
